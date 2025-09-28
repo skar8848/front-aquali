@@ -1,0 +1,25 @@
+[
+  {
+    "id": "sui-usdc-pool-001",
+    "name": "SUI/USDC Pool",
+    "token0": {
+      "address": "0x2::sui::SUI",
+      "symbol": "SUI",
+      "name": "Sui",
+      "decimals": 9
+    },
+    "token1": {
+      "address": "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+      "symbol": "USDC",
+      "name": "USD Coin", 
+      "decimals": 6
+    },
+    "feeTier": "0.003",
+    "tvlUSD": "1234567",
+    "volumeUSD": "123456",
+    "apr": "12.34",
+    "liquidity": "500000000000000000000000",
+    "sqrtPriceX96": "1234567890123456789012345678",
+    "tick": 0
+  }
+]

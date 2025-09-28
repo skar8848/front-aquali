@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Sui",
+    "address": "0x2::sui::SUI",
+    "symbol": "SUI",
+    "decimals": 9,
+    "logoURI": "assets/img/tokens/sui/sui.svg",
+    "website": "https://sui.io",
+    "twitter": "https://twitter.com/SuiNetwork",
+    "color": "rgb(59, 130, 246)"
+  },
+  {
+    "name": "USD Coin",
+    "address": "0x5d4b302506645c37ff133b98c4b50a5ae14841659738d6d733d59d0d217a93bf::coin::COIN",
+    "symbol": "USDC",
+    "decimals": 6,
+    "logoURI": "assets/img/tokens/sui/usdc.svg",
+    "website": "https://www.circle.com",
+    "twitter": "https://twitter.com/circle",
+    "color": "rgb(39, 116, 202)"
+  }
+]
